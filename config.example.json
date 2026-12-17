@@ -1,0 +1,18 @@
+{
+  "admins": ["${HOST_USER}"],
+  "trustedNetworks": [],
+  "miners": ["xmrig", "minerd", "cpuminer", "t-rex", "ethminer", "lolminer"],
+  "poolIPs": [],
+  "ignoreCPU": ["ffmpeg", "jellyfin-ffmpeg", "restic", "borg", "clamscan"],
+  "cpuPercent": 85,
+  "cpuSeconds": 300,
+  "requiredFiles": ["/etc/passwd", "/etc/group", "/etc/shadow", "/etc/sudoers", "/usr/bin/sudo", "/usr/bin/ssh", "/usr/sbin/sshd", "/usr/bin/bash", "/usr/bin/su"],
+  "watch": [
+    "/etc/passwd", "/etc/group", "/etc/shadow", "/etc/sudoers", "/etc/sudoers.d/*",
+    "/etc/ssh/sshd_config", "/etc/ssh/sshd_config.d/*", "/home/${HOST_USER}/.ssh/authorized_keys",
+    "/root/.ssh/authorized_keys", "/etc/crontab", "/etc/cron*/*", "/var/spool/cron/crontabs/*",
+    "/etc/systemd/system/*", "/etc/systemd/system/*/*", "/home/*/.config/systemd/user/*",
+    "/etc/ufw/*.rules", "/etc/nftables.conf", "/etc/docker/daemon.json",
+    "/usr/bin/sudo", "/usr/bin/ssh", "/usr/sbin/sshd", "/usr/bin/bash", "/usr/bin/su"
+  ]
+}

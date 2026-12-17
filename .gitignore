@@ -1,0 +1,33 @@
+# Private host settings and credentials
+.env*
+!.env.example
+/config.json
+/config.json.*
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local databases and runtime output
+*.db*
+*.sqlite*
+*.log
+*.log.*
+/data/
+/reports/
+/inventory/
+/traffic/
+/checks/
+/signatures/
+
+# Dependencies, tooling and editor files
+node_modules/
+.venv/
+coverage/
+.eslintcache
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~

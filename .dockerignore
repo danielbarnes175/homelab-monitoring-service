@@ -1,0 +1,15 @@
+*
+!Dockerfile
+!app/
+app/*
+!app/*.mjs
+!app/checks/
+!app/shared/
+!app/services/
+!app/dashboard/
+app/*/*
+!app/checks/*.mjs
+!app/shared/*.mjs
+!app/services/*.mjs
+!app/dashboard/*.mjs
+!app/dashboard/dashboard.css
